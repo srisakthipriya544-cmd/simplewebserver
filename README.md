@@ -37,9 +37,9 @@ Start the server script and check for errors.
 Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
 
 ## PROGRAM:
-rom http.server import HTTPServer, BaseHTTPRequestHandler
+from http.server import HTTPServer, BaseHTTPRequestHandler
 
-content = '''<!DOCTYPE html>
+content = """<!DOCTYPE html>
 <html>
 <head>
     <title>Top 5 Revenue Generating Software Companies</title>
@@ -79,7 +79,8 @@ content = '''<!DOCTYPE html>
         </tr>
     </table>
 </body>
-</html>'''
+</html>
+"""
 
 class MyHandler(BaseHTTPRequestHandler):
     def do_GET(self):
